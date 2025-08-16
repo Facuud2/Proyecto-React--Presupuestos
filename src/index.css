@@ -1,0 +1,16 @@
+@import 'tailwindcss';
+
+/*** SWIPE LIST OVERRIDES **/
+.swipeable-list-item__leading-actions, 
+.swipeable-list-item__trailing-actions {
+  @apply text-white text-lg uppercase font-bold tracking-wide shadow-lg;
+}
+.swipeable-list-item__leading-actions{
+  @apply bg-gradient-to-r from-purple-700 via-purple-500 to-purple-800  border-purple-300 rounded-xl;
+}
+.swipeable-list-item__trailing-actions {
+  @apply bg-gradient-to-r from-red-700 via-red-500 to-red-800 border-red-300 rounded-xl;
+}
+.swipeable-list .swipe-action {
+  @apply flex justify-center items-center rounded-xl transition-all duration-200;
+}
